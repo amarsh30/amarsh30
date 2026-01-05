@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Risha Amara</h1>
+<h1 align="center">Hi 👋, I'm Amar</h1>
 <h3 align="center">A passionate Mobile Developer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=amarsh30&label=Profile%20views&color=0e75b6&style=flat" alt="amarsh30" /> </p>
