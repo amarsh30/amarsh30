@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="288" viewBox="0 0 640 288" role="img" aria-labelledby="title description">
+<title id="title">GitHub Stats for amarsh30</title>
+<desc id="description">Public GitHub statistics, updated 2026-12-01. Private repositories are excluded.</desc>
+<style>text{font-family:Segoe UI,Arial,sans-serif}.value{font-size:25px;font-weight:700;fill:#edf4ff}.label{font-size:14px;fill:#bfd0e4}</style>
+<rect x="1" y="1" width="638" height="286" rx="18" fill="#192b41" stroke="#344b67"/>
+<text x="28" y="40" fill="#a8c8eb" font-size="21" font-weight="700">GitHub Stats</text>
+<text x="612" y="39" text-anchor="end" fill="#8daac9" font-size="14">@amarsh30</text>
+<path d="M28 59H612" stroke="#344b67"/>
+<text x="28" y="100" class="value">30</text><text x="108" y="99" class="label">Public repositories</text><text x="328" y="100" class="value">0</text><text x="408" y="99" class="label">Stars received</text><text x="28" y="164" class="value">16</text><text x="108" y="163" class="label">Followers</text><text x="328" y="164" class="value">0</text><text x="408" y="163" class="label">Forks received</text><text x="28" y="228" class="value">14</text><text x="108" y="227" class="label">Public pull requests</text><text x="328" y="228" class="value">0</text><text x="408" y="227" class="label">Public issues</text>
+<text x="28" y="266" fill="#8daac9" font-size="12">Public activity only · Updated 2026-12-01 UTC</text>
+</svg>

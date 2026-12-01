@@ -1,27 +1,47 @@
-<h1 align="center">Hi 👋, I'm Amar</h1>
-<h3 align="center">A passionate Mobile Developer</h3>
+<h1 align="center">Hi, I'm Amar</h1>
+<h3 align="center">Mobile Developer · Flutter & Kotlin</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=amarsh30&label=Profile%20views&color=0e75b6&style=flat" alt="amarsh30" /> </p>
+I build scalable, maintainable mobile applications with **Flutter** and **Kotlin**, using **Clean Architecture**, **MVVM**, and **BLoC**. I care about code quality, reusable components, and reliable user experiences.
 
-- 🔭 I’m studying on **University of Computer Indonesia**
+- Currently exploring **Kotlin Multiplatform (KMP)**, **Jetpack Compose**, and **MVI**.
+- Experienced in REST API integration, modularization, dependency injection, and mobile application maintenance.
+- Portfolio: [Mobile Development Portfolio](https://amarsh30.github.io/website-portofolio/)
 
-- 📫 How to reach me [risha.amaraa@gmail.com](rishaamaraa@gmail.com)
+### Connect with me
 
-- ⚡ Fun fact **I am Humble**
+[LinkedIn](https://www.linkedin.com/in/risha-amara-52a7b9218/) · [Email](mailto:risha.amaraa@gmail.com) · [Portfolio](https://amarsh30.github.io/website-portofolio/)
 
-- 🌱 I’m currently learning **Android & Flutter**
+### Languages & Mobile Development
 
-- 💬 Ask me about **Mobile Development**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/risha-amara-52a7b9218/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/risha-amara-52a7b9218/" height="30" width="40" /></a>
+<p>
+  <img src="assets/icons/kotlin.svg" alt="Kotlin" title="Kotlin" width="44" height="44" />
+  <img src="assets/icons/dart.svg" alt="Dart" title="Dart" width="44" height="44" />
+  <img src="assets/icons/flutter.svg" alt="Flutter" title="Flutter" width="44" height="44" />
+  <img src="assets/icons/android.svg" alt="Android SDK" title="Android SDK" width="44" height="44" />
+  <img src="assets/icons/firebase.svg" alt="Firebase" title="Firebase" width="44" height="44" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+**Kotlin · Dart · Flutter · Android SDK · Firebase**
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amarsh30&theme=nightowl&show_icons=true)
+### Architecture & Data
 
+Clean Architecture · MVVM · BLoC State Management · Modularization · Dependency Injection · SOLID · REST APIs · Dio · Retrofit · JSON Serializable · Room · Coroutines · Offline First
 
+### Tools
 
+<p>
+  <img src="assets/icons/androidstudio.svg" alt="Android Studio" title="Android Studio" width="44" height="44" />
+  <img src="assets/icons/intellij.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="44" height="44" />
+  <img src="assets/icons/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="44" height="44" />
+  <img src="assets/icons/postman.svg" alt="Postman" title="Postman" width="44" height="44" />
+  <img src="assets/icons/git.svg" alt="Git" title="Git" width="44" height="44" />
+  <img src="assets/icons/figma.svg" alt="Figma" title="Figma" width="44" height="44" />
+</p>
+
+**Android Studio · IntelliJ IDEA · Visual Studio Code · Postman · MITM Proxy · Git · Figma**
+
+### GitHub Stats
+
+![Public GitHub statistics for amarsh30](assets/github-stats.svg)
+
+<sub>Public statistics are refreshed daily. Private repositories are excluded.</sub>
