@@ -40,8 +40,10 @@ Clean Architecture · MVVM · BLoC State Management · Modularization · Depende
 
 **Android Studio · IntelliJ IDEA · Visual Studio Code · Postman · MITM Proxy · Git · Figma**
 
-### GitHub Stats
+### GitHub Activity
 
-![Public GitHub statistics for amarsh30](assets/github-stats.svg)
+![Commit contributions, active days and contribution streaks](assets/github-stats.svg)
 
-<sub>Public statistics are refreshed daily. Private repositories are excluded.</sub>
+![Daily GitHub contribution calendar](assets/contribution-calendar.svg)
+
+<sub>Activity over the past 12 months, refreshed daily. The calendar includes commits, pull requests, issues, and reviews.</sub>
