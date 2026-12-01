@@ -42,8 +42,6 @@ Clean Architecture · MVVM · BLoC State Management · Modularization · Depende
 
 ### GitHub Activity
 
-![Commit contributions, active days and contribution streaks](assets/github-stats.svg)
-
 ![Daily GitHub contribution calendar](assets/contribution-calendar.svg)
 
 <sub>Activity over the past 12 months, refreshed daily. The calendar includes commits, pull requests, issues, and reviews.</sub>
